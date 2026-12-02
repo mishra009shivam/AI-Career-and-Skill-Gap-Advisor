@@ -1,0 +1,485 @@
+{
+  "skills": {
+    "python": {
+      "name": "Python Programming",
+      "category": "Programming",
+      "difficulty": "Beginner",
+      "estimated_hours": 40,
+      "description": "Core Python syntax, functions, OOP, and standard library.",
+      "prerequisites": [],
+      "is_a": ["Programming Language"]
+    },
+    "git": {
+      "name": "Git & Version Control",
+      "category": "Software Engineering",
+      "difficulty": "Beginner",
+      "estimated_hours": 12,
+      "description": "Branching, merging, pull requests, and collaborative workflows.",
+      "prerequisites": [],
+      "is_a": ["Developer Tool"]
+    },
+    "math_foundations": {
+      "name": "Discrete Math & Logic",
+      "category": "Mathematics",
+      "difficulty": "Beginner",
+      "estimated_hours": 35,
+      "description": "Propositional logic, predicate logic, sets, and graph theory.",
+      "prerequisites": [],
+      "is_a": ["Mathematics"]
+    },
+    "linear_algebra": {
+      "name": "Linear Algebra",
+      "category": "Mathematics",
+      "difficulty": "Intermediate",
+      "estimated_hours": 40,
+      "description": "Vectors, matrices, eigenvalues, and matrix decompositions.",
+      "prerequisites": ["math_foundations"],
+      "is_a": ["Mathematics"]
+    },
+    "probability_stats": {
+      "name": "Probability & Statistics",
+      "category": "Mathematics",
+      "difficulty": "Intermediate",
+      "estimated_hours": 40,
+      "description": "Distributions, Bayes theorem, hypothesis testing, and estimation.",
+      "prerequisites": ["math_foundations"],
+      "is_a": ["Mathematics"]
+    },
+    "data_structures": {
+      "name": "Data Structures",
+      "category": "Computer Science",
+      "difficulty": "Intermediate",
+      "estimated_hours": 45,
+      "description": "Arrays, linked lists, trees, graphs, hash tables, and heaps.",
+      "prerequisites": ["python"],
+      "is_a": ["Computer Science Core"]
+    },
+    "algorithms": {
+      "name": "Algorithms & Complexity",
+      "category": "Computer Science",
+      "difficulty": "Intermediate",
+      "estimated_hours": 50,
+      "description": "Sorting, searching, graph traversal, dynamic programming, Big-O.",
+      "prerequisites": ["data_structures", "math_foundations"],
+      "is_a": ["Computer Science Core"]
+    },
+    "sql": {
+      "name": "SQL & Relational Databases",
+      "category": "Data Engineering",
+      "difficulty": "Beginner",
+      "estimated_hours": 25,
+      "description": "Queries, joins, indexing, normalization, and schema design.",
+      "prerequisites": [],
+      "is_a": ["Database Technology"]
+    },
+    "pandas": {
+      "name": "Data Manipulation (Pandas/NumPy)",
+      "category": "Data Science",
+      "difficulty": "Intermediate",
+      "estimated_hours": 30,
+      "description": "DataFrames, vectorized operations, cleaning, and aggregation.",
+      "prerequisites": ["python"],
+      "is_a": ["Data Science Library"]
+    },
+    "data_analysis": {
+      "name": "Exploratory Data Analysis",
+      "category": "Data Science",
+      "difficulty": "Intermediate",
+      "estimated_hours": 25,
+      "description": "Data visualization, summary statistics, and feature inspection.",
+      "prerequisites": ["pandas", "probability_stats"],
+      "is_a": ["Data Science"]
+    },
+    "scikit_learn": {
+      "name": "Scikit-Learn",
+      "category": "Machine Learning",
+      "difficulty": "Intermediate",
+      "estimated_hours": 30,
+      "description": "Classical ML pipelines, cross-validation, and model evaluation.",
+      "prerequisites": ["pandas", "probability_stats"],
+      "is_a": ["ML Framework"]
+    },
+    "machine_learning": {
+      "name": "Machine Learning",
+      "category": "Artificial Intelligence",
+      "difficulty": "Intermediate",
+      "estimated_hours": 60,
+      "description": "Supervised and unsupervised learning, regularization, and bias-variance.",
+      "prerequisites": ["linear_algebra", "probability_stats", "scikit_learn"],
+      "is_a": ["Artificial Intelligence"]
+    },
+    "deep_learning": {
+      "name": "Deep Learning",
+      "category": "Artificial Intelligence",
+      "difficulty": "Advanced",
+      "estimated_hours": 65,
+      "description": "Neural networks, backpropagation, CNNs, RNNs, and transformers.",
+      "prerequisites": ["machine_learning", "linear_algebra"],
+      "is_a": ["Artificial Intelligence"]
+    },
+    "pytorch": {
+      "name": "PyTorch",
+      "category": "Machine Learning",
+      "difficulty": "Advanced",
+      "estimated_hours": 40,
+      "description": "Tensors, autograd, custom neural modules, and GPU training loops.",
+      "prerequisites": ["python", "deep_learning"],
+      "is_a": ["ML Framework"]
+    },
+    "nlp": {
+      "name": "Natural Language Processing",
+      "category": "Artificial Intelligence",
+      "difficulty": "Advanced",
+      "estimated_hours": 50,
+      "description": "Tokenization, embeddings, sequence models, and language models.",
+      "prerequisites": ["deep_learning", "python"],
+      "is_a": ["Artificial Intelligence"]
+    },
+    "symbolic_ai": {
+      "name": "Symbolic AI & Knowledge Systems",
+      "category": "Artificial Intelligence",
+      "difficulty": "Intermediate",
+      "estimated_hours": 40,
+      "description": "Semantic networks, production rules, inference engines, and search.",
+      "prerequisites": ["math_foundations", "data_structures"],
+      "is_a": ["Artificial Intelligence"]
+    },
+    "fastapi": {
+      "name": "REST APIs & FastAPI",
+      "category": "Backend Engineering",
+      "difficulty": "Intermediate",
+      "estimated_hours": 25,
+      "description": "Building typed RESTful APIs, validation, and async endpoints.",
+      "prerequisites": ["python"],
+      "is_a": ["Web Framework"]
+    },
+    "docker": {
+      "name": "Docker & Containerization",
+      "category": "DevOps",
+      "difficulty": "Intermediate",
+      "estimated_hours": 20,
+      "description": "Container images, Dockerfiles, compose, and reproducible builds.",
+      "prerequisites": ["git"],
+      "is_a": ["DevOps Tool"]
+    },
+    "cloud_basics": {
+      "name": "Cloud Computing Basics",
+      "category": "DevOps",
+      "difficulty": "Intermediate",
+      "estimated_hours": 30,
+      "description": "Compute, storage, IAM, and managed cloud services.",
+      "prerequisites": ["docker"],
+      "is_a": ["Infrastructure"]
+    },
+    "mlops": {
+      "name": "MLOps & Model Deployment",
+      "category": "DevOps",
+      "difficulty": "Advanced",
+      "estimated_hours": 45,
+      "description": "CI/CD for ML, model registries, monitoring, and serving.",
+      "prerequisites": ["machine_learning", "docker", "fastapi"],
+      "is_a": ["Artificial Intelligence", "DevOps"]
+    }
+  },
+  "careers": {
+    "ml_engineer": {
+      "title": "Machine Learning Engineer",
+      "domain": "Artificial Intelligence",
+      "description": "Designs, trains, evaluates, and deploys production machine learning systems.",
+      "required_skills": [
+        "python",
+        "git",
+        "linear_algebra",
+        "probability_stats",
+        "data_structures",
+        "machine_learning",
+        "deep_learning",
+        "pytorch",
+        "fastapi",
+        "docker"
+      ],
+      "recommended_skills": ["mlops", "sql", "algorithms"]
+    },
+    "data_scientist": {
+      "title": "Data Scientist",
+      "domain": "Data Science",
+      "description": "Extracts insights from data using statistics, EDA, and predictive modeling.",
+      "required_skills": [
+        "python",
+        "sql",
+        "probability_stats",
+        "linear_algebra",
+        "pandas",
+        "data_analysis",
+        "scikit_learn",
+        "machine_learning"
+      ],
+      "recommended_skills": ["git", "deep_learning"]
+    },
+    "ai_researcher": {
+      "title": "AI Researcher (Symbolic & Neural)",
+      "domain": "Artificial Intelligence",
+      "description": "Researches foundational AI paradigms combining symbolic reasoning and neural models.",
+      "required_skills": [
+        "python",
+        "math_foundations",
+        "linear_algebra",
+        "probability_stats",
+        "algorithms",
+        "symbolic_ai",
+        "machine_learning",
+        "deep_learning",
+        "pytorch"
+      ],
+      "recommended_skills": ["nlp", "git"]
+    },
+    "backend_developer": {
+      "title": "Backend Software Engineer",
+      "domain": "Software Engineering",
+      "description": "Builds scalable APIs, databases, and containerized backend services.",
+      "required_skills": [
+        "python",
+        "git",
+        "data_structures",
+        "algorithms",
+        "sql",
+        "fastapi",
+        "docker"
+      ],
+      "recommended_skills": ["cloud_basics"]
+    },
+    "nlp_engineer": {
+      "title": "NLP Engineer",
+      "domain": "Artificial Intelligence",
+      "description": "Builds language understanding, text processing, and LLM-powered applications.",
+      "required_skills": [
+        "python",
+        "linear_algebra",
+        "probability_stats",
+        "machine_learning",
+        "deep_learning",
+        "pytorch",
+        "nlp"
+      ],
+      "recommended_skills": ["fastapi", "docker", "symbolic_ai"]
+    },
+    "mlops_engineer": {
+      "title": "MLOps Engineer",
+      "domain": "DevOps & AI",
+      "description": "Automates ML pipelines, containerization, cloud infrastructure, and model serving.",
+      "required_skills": [
+        "python",
+        "git",
+        "machine_learning",
+        "fastapi",
+        "docker",
+        "cloud_basics",
+        "mlops"
+      ],
+      "recommended_skills": ["sql", "pytorch"]
+    }
+  },
+  "production_rules": [
+    {
+      "id": "R1",
+      "name": "Beginner Foundation Check",
+      "category": "Readiness",
+      "priority": 10,
+      "description": "If student lacks Python, recommend starting with Python Programming before advanced CS or AI topics.",
+      "conditions": {
+        "lacks_skill": ["python"]
+      },
+      "conclusions": {
+        "inferred_facts": ["needs_programming_foundation"],
+        "recommendations": [
+          "Prioritize Python Programming (40 hrs) as your immediate starting point."
+        ]
+      }
+    },
+    {
+      "id": "R2",
+      "name": "Math Readiness for AI/ML",
+      "category": "Readiness",
+      "priority": 9,
+      "description": "If student targets an AI/ML career and lacks Linear Algebra or Probability, flag math foundation gap.",
+      "conditions": {
+        "target_domain_in": ["Artificial Intelligence", "Data Science", "DevOps & AI"],
+        "lacks_any_skill": ["linear_algebra", "probability_stats"]
+      },
+      "conclusions": {
+        "inferred_facts": ["needs_math_foundation"],
+        "recommendations": [
+          "Strengthen Linear Algebra and Probability & Statistics before studying Machine Learning."
+        ]
+      }
+    },
+    {
+      "id": "R3",
+      "name": "Strong Programming Profile",
+      "category": "Profile",
+      "priority": 8,
+      "description": "If student has Python, Data Structures, and Algorithms, infer strong CS programming foundation.",
+      "conditions": {
+        "has_all_skills": ["python", "data_structures", "algorithms"]
+      },
+      "conclusions": {
+        "inferred_facts": ["strong_cs_foundation"],
+        "recommendations": [
+          "Your core CS foundation is strong; you can accelerate into specialized frameworks."
+        ]
+      }
+    },
+    {
+      "id": "R4",
+      "name": "ML Ready Inference",
+      "category": "Progression",
+      "priority": 7,
+      "description": "If student has Linear Algebra, Probability & Statistics, and Scikit-Learn, they are ready for Machine Learning.",
+      "conditions": {
+        "has_all_skills": ["linear_algebra", "probability_stats", "scikit_learn"],
+        "lacks_skill": ["machine_learning"]
+      },
+      "conclusions": {
+        "inferred_facts": ["ready_for_machine_learning"],
+        "recommendations": [
+          "All prerequisites are satisfied: you are ready to start Machine Learning."
+        ]
+      }
+    },
+    {
+      "id": "R5",
+      "name": "Deep Learning Readiness",
+      "category": "Progression",
+      "priority": 7,
+      "description": "If student has Machine Learning and Linear Algebra but lacks Deep Learning, mark ready for Deep Learning.",
+      "conditions": {
+        "has_all_skills": ["machine_learning", "linear_algebra"],
+        "lacks_skill": ["deep_learning"]
+      },
+      "conclusions": {
+        "inferred_facts": ["ready_for_deep_learning"],
+        "recommendations": [
+          "You have the required ML and Linear Algebra background to begin Deep Learning."
+        ]
+      }
+    },
+    {
+      "id": "R6",
+      "name": "Production Engineering Gap",
+      "category": "Career Alignment",
+      "priority": 6,
+      "description": "If student has Machine Learning but lacks Git or Docker, recommend software engineering tooling.",
+      "conditions": {
+        "has_all_skills": ["machine_learning"],
+        "lacks_any_skill": ["git", "docker"]
+      },
+      "conclusions": {
+        "inferred_facts": ["needs_engineering_tooling"],
+        "recommendations": [
+          "Add Git and Docker to make your ML projects reproducible and production-ready."
+        ]
+      }
+    },
+    {
+      "id": "R7",
+      "name": "High Career Readiness",
+      "category": "Assessment",
+      "priority": 10,
+      "description": "If student readiness score is >= 75%, classify as High Readiness.",
+      "conditions": {
+        "min_readiness_pct": 75
+      },
+      "conclusions": {
+        "inferred_facts": ["high_career_readiness"],
+        "recommendations": [
+          "You are highly ready for this role; focus on capstone projects and remaining gaps."
+        ]
+      }
+    },
+    {
+      "id": "R8",
+      "name": "Moderate Career Readiness",
+      "category": "Assessment",
+      "priority": 5,
+      "description": "If student readiness score is between 40% and 74%, classify as Moderate Readiness.",
+      "conditions": {
+        "min_readiness_pct": 40,
+        "max_readiness_pct": 74.99
+      },
+      "conclusions": {
+        "inferred_facts": ["moderate_career_readiness"],
+        "recommendations": [
+          "You have a solid start; follow the topological learning roadmap to close core gaps."
+        ]
+      }
+    },
+    {
+      "id": "R9",
+      "name": "Early Stage Readiness",
+      "category": "Assessment",
+      "priority": 5,
+      "description": "If student readiness score is below 40%, classify as Early Stage.",
+      "conditions": {
+        "max_readiness_pct": 39.99
+      },
+      "conclusions": {
+        "inferred_facts": ["early_stage_readiness"],
+        "recommendations": [
+          "Begin with foundational prerequisites before tackling advanced career-specific skills."
+        ]
+      }
+    },
+    {
+      "id": "R10",
+      "name": "Data Science Pipeline Readiness",
+      "category": "Progression",
+      "priority": 7,
+      "description": "If student has Python, Pandas, and Probability & Statistics, they are ready for Scikit-Learn.",
+      "conditions": {
+        "has_all_skills": ["python", "pandas", "probability_stats"],
+        "lacks_skill": ["scikit_learn"]
+      },
+      "conclusions": {
+        "inferred_facts": ["ready_for_scikit_learn"],
+        "recommendations": [
+          "You have Python, Pandas, and Probability & Statistics; you are ready to learn Scikit-Learn."
+        ]
+      }
+    },
+    {
+      "id": "R11",
+      "name": "NLP Specialization Readiness",
+      "category": "Progression",
+      "priority": 7,
+      "description": "If student has Deep Learning and PyTorch, they are ready for Natural Language Processing.",
+      "conditions": {
+        "has_all_skills": ["deep_learning", "pytorch"],
+        "lacks_skill": ["nlp"]
+      },
+      "conclusions": {
+        "inferred_facts": ["ready_for_nlp"],
+        "recommendations": [
+          "With Deep Learning and PyTorch complete, you are ready to specialize in Natural Language Processing."
+        ]
+      }
+    },
+    {
+      "id": "R12",
+      "name": "MLOps Deployment Readiness",
+      "category": "Progression",
+      "priority": 7,
+      "description": "If student has Machine Learning, Docker, and FastAPI, they are ready for MLOps.",
+      "conditions": {
+        "has_all_skills": ["machine_learning", "docker", "fastapi"],
+        "lacks_skill": ["mlops"]
+      },
+      "conclusions": {
+        "inferred_facts": ["ready_for_mlops"],
+        "recommendations": [
+          "You have ML, Docker, and FastAPI; you are ready for MLOps & Model Deployment."
+        ]
+      }
+    }
+  ]
+}
+
